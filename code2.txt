@@ -1,0 +1,12 @@
+My Second Notes
+
+Files in this folder:
+- code.py -> Binary Search program
+- code1.txt -> My learning notes
+- code2.txt -> About this project
+
+How to run:
+python code.py
+
+Goal:
+To improve my coding skills and build real projects.
