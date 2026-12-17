@@ -1,0 +1,15 @@
+My First Coding Notes `
+
+What I Learned Today:
+- Binary Search Algorithm
+- How to use loops and conditions
+- How to find an element in a sorted list
+
+Binary Search Logic:
+1. Find the middle element
+2. If middle == key, element found
+3. If key is greater, search in right half
+4. If key is smaller, search in left half
+5. Repeat until element is found or list ends
+
+I am learning step by step. One day at a time!
